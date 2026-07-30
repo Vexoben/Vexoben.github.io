@@ -1,0 +1,29 @@
+- date: "Jul 2026"
+  text: >-
+    Our paper
+    [Certified Program Synthesis with a Multi-Modal Verifier](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/263/Certified-Program-Synthesis-with-a-Multi-modal-Verifier)
+    has been accepted to **ASE 2026** and is **to appear**.
+
+- date: "Jul 2026"
+  text: >-
+    Our paper
+    [Velvet: A Foundational Multi-Modal Verifier for Imperative Programs in Lean](/files/velvet-cav2026.pdf)
+    received a **Distinguished Paper Award** at **CAV 2026**.
+
+- date: "Jul 2026"
+  text: >-
+    Our paper
+    [QCP: A Practical Separation Logic-Based C Program Verification Tool](/files/qcp-tase2026.pdf)
+    appeared at **TASE 2026**.
+
+- date: "Jul 2026"
+  text: >-
+    Our paper
+    [A Complete Program Logic for Compositional Linearizability](/files/lhl-ecoop2026.pdf)
+    received a **Distinguished Paper Award** at **ECOOP 2026**.
+
+- date: "Dec 2024"
+  text: >-
+    Our paper
+    [VEP: A Two-stage Verification Toolchain for Full eBPF Programmability](/files/nsdi2025.pdf)
+    was accepted to **NSDI 2025**.

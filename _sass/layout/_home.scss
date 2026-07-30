@@ -1,0 +1,73 @@
+/* ==========================================================================
+   NEWS, ACTIVITIES, AND PUBLICATIONS
+   ========================================================================== */
+
+.publication-award {
+  color: #b45309;
+}
+
+html[data-theme="dark"] .publication-award {
+  color: #fbbf24;
+}
+
+.news-list {
+  margin-top: 1rem;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.news-item__date {
+  color: var(--global-base-color);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.news-item__content {
+  min-width: 0;
+
+  p {
+    margin: 0;
+  }
+}
+
+.activity-list {
+  max-width: 46rem;
+}
+
+.activity-entry {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.activity-entry__year {
+  color: var(--global-base-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.page__content .activity-entry__title {
+  margin: 0 0 0.2rem;
+  padding: 0;
+  border: 0;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.activity-entry__role {
+  margin: 0;
+}
+
+@include breakpoint(max-width $small) {
+  .news-item,
+  .activity-entry {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
