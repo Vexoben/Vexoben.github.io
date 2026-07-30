@@ -14,4 +14,13 @@ My research interests lie in Program Verification, Programming Languages, and So
 
 You can find my publications <a href="publications"> here </a>.
 
-<a href="/oi-blog"> here </a> is my old blog, where I used to write problem solutions and some essays during high school when I was participating in programming contests. The blog is written in Chinese and is no longer maintained. I am considering setting up a new one.
+## News
+
+<div class="news-list">
+    {% for item in site.data.news %}
+      <article class="news-item">
+        <div class="news-item__date">{{ item.date }}</div>
+        <div class="news-item__content">{{ item.text | markdownify }}</div>
+      </article>
+    {% endfor %}
+</div>

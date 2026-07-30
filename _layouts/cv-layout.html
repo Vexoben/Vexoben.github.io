@@ -13,7 +13,8 @@ layout: compress
     <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %} | {{ site.name | default: site.title }}</title>
     {% include head.html %}
     {% include head/custom.html %}
-    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/cv-layout.css">
+    {% assign asset_version = site.time | date: "%s" %}
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/cv-layout.css?v={{ asset_version }}">
   </head>
 
   <body class="cv-layout">
