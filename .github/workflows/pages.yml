@@ -25,14 +25,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check out website and CV source
+      - name: Check out website
         uses: actions/checkout@v6
         with:
-          submodules: recursive
           fetch-depth: 0
 
-      - name: Update CV source
-        run: git submodule update --remote --recursive
+      - name: Check CV repository access
+        env:
+          CV_REPO_TOKEN: ${{ secrets.CV_REPO_TOKEN }}
+        run: |
+          if [ -z "$CV_REPO_TOKEN" ]; then
+            echo "Missing CV_REPO_TOKEN repository secret."
+            echo "Add a fine-grained token with read access to Vexoben/CV-Vexoben."
+            exit 1
+          fi
+
+      - name: Check out latest CV source
+        uses: actions/checkout@v6
+        with:
+          repository: Vexoben/CV-Vexoben
+          path: CV-Vexoben
+          token: ${{ secrets.CV_REPO_TOKEN }}
 
       - name: Compile CV
         uses: xu-cheng/latex-action@v4
