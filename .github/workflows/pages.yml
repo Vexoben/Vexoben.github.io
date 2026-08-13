@@ -50,10 +50,13 @@ jobs:
       - name: Compile CV
         uses: xu-cheng/latex-action@v4
         with:
-          root_file: CV-Vexoben/main.tex
+          working_directory: CV-Vexoben
+          root_file: main.tex
 
       - name: Install compiled CV
-        run: cp CV-Vexoben/main.pdf files/cv.pdf
+        run: |
+          test -s CV-Vexoben/main.pdf
+          cp CV-Vexoben/main.pdf files/cv.pdf
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
