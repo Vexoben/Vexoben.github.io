@@ -162,6 +162,7 @@ include:
   - _pages
   - files
 exclude:
+  - CV-Vexoben
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
