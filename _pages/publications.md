@@ -5,10 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
-- <a href="https://arxiv.org/pdf/2604.16584">Certified Program Synthesis with a Multi-Modal Verifier</a><br/>
+- <a href="/files/leetproof-ase2026.pdf">Certified Program Synthesis with a Multi-Modal Verifier</a><br/>
   <strong>Yueyang Feng</strong><sup>*</sup>, Dipesh Kafle<sup>*</sup>, Vladimir Gladshtein, Vitaly Kurin, George Pîrlea, Qiyuan Zhao, Peter Müller, Ilya Sergey
   <br/>
-  41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026), to appear.
+  41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
   <br/>
   <sup>*</sup>These authors contributed equally to this work.
 
