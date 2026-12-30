@@ -5,6 +5,11 @@ permalink: /publications/
 author_profile: true
 ---
 
+- <a href="https://arxiv.org/abs/2612.22330v1">Efficient Multi-modal Verification of Distributed Protocols</a><br/>
+  <strong>Yueyang Feng</strong>, Qiyuan Zhao, Dipesh Kafle, George Pîrlea, Vasilii Nesterov, Riyaz Ahuja, Linard Arquint, Ilya Sergey
+  <br/>
+  In submission.
+
 - <a href="/files/leetproof-ase2026.pdf">Certified Program Synthesis with a Multi-Modal Verifier</a><br/>
   <strong>Yueyang Feng</strong><sup>*</sup>, Dipesh Kafle<sup>*</sup>, Vladimir Gladshtein, Vitaly Kurin, George Pîrlea, Qiyuan Zhao, Peter Müller, Ilya Sergey
   <br/>
